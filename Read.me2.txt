@@ -1,0 +1,27 @@
+# SQL Data Analysis using Olist E-commerce Dataset
+
+## Objective
+Use SQL queries to extract and analyze data from a database.
+
+## Tools Used
+- PostgreSQL
+- pgAdmin
+
+## Dataset
+Olist E-commerce Dataset
+
+## Concepts Covered
+- SELECT
+- WHERE
+- ORDER BY
+- GROUP BY
+- INNER JOIN
+- LEFT JOIN
+- RIGHT JOIN
+- Aggregate Functions
+- Subqueries
+- Views
+- Indexes
+
+## Outcome
+Performed SQL-based analysis on customer and order data.
